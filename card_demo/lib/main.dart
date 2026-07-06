@@ -15,27 +15,68 @@ class CardDemoApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(
           title: const Text('Restaurant Menu'),
+          backgroundColor: Colors.green,
         ),
         body: Center(
           child: Card(
-            elevation: 8,
-            color: Colors.green.shade100,
-            margin: const EdgeInsets.all(20),
-            child: const Padding(
-              padding: EdgeInsets.all(20),
+            elevation: 0,
+            margin: const EdgeInsets.all(50),
+            color: Colors.white,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(20),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(
-                    '🍔 Beef Burger',
+                  const Icon(
+                    Icons.fastfood,
+                    size: 70,
+                    color: Colors.green,
+                  ),
+
+                  const SizedBox(height: 10),
+
+                  const Text(
+                    'Beef Burger',
                     style: TextStyle(
-                      fontSize: 24,
+                      fontSize: 26,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
-                  SizedBox(height: 10),
-                  Text(
-                    'A delicious burger served with fries.',
+
+                  const SizedBox(height: 8),
+
+                  const Text(
+                    'Juicy grilled beef burger served with crispy fries and a soft drink.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 16),
+                  ),
+
+                  const SizedBox(height: 15),
+
+                  const Text(
+                    '\$8.99',
+                    style: TextStyle(
+                      fontSize: 22,
+                      color: Colors.green,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  SizedBox(
+                    width: double.infinity,
+                    child: ElevatedButton(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: Colors.green,
+                        foregroundColor: Colors.white,
+                      ),
+                      child: const Text("Order Now"),
+                    ),
                   ),
                 ],
               ),
